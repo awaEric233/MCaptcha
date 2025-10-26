@@ -1,0 +1,101 @@
+h1,
+p {
+  margin: 0;
+}
+
+.copyright {
+  text-align: center;
+  font-size: smaller;
+  margin-top: 0.5em;
+  color: white;
+}
+
+.container-a {
+  border: #337f00 0.25em solid;
+  background-image: url('./Assets/Background.png');
+  padding: 1em;
+  padding-bottom: 0.5em;
+  box-shadow: #337f00 0 0 1.5em;
+  display: inline-table;
+}
+.container-b {
+  border: #8b6c3a 0.25em solid;
+  background-image: url('./Assets/CraftBackground.png');
+  padding: 1em;
+  box-shadow: #8b6c3a 0 0 1.5em;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.prompt {
+  background-color: #71ba1a;
+  padding: 1em;
+  color: white;
+  border: white 0.25em solid;
+  margin-bottom: 0.5em;
+}
+.verify {
+  background-color: white;
+  padding: 1em;
+}
+.image-drop {
+  margin: 0.1em;
+  padding: 0.7em;
+  max-width: 5em;
+  min-width: 5em;
+  max-height: 5em;
+  min-height: 5em;
+  background-color: rgb(245, 245, 245);
+  border: rgb(245, 245, 245) 0.3em solid;
+  transition: 0.2s ease;
+}
+.image-drop:hover {
+  border: #71ba1a 0.3em solid;
+  transition: 0.2s ease;
+}
+.image-drop-error {
+  border: rgb(255, 55, 0) 0.3em solid;
+  transition: 0.2s ease;
+}
+.image-drop-pass {
+  border: #71ba1a 0.3em solid;
+  transition: 0.2s ease;
+}
+.image-drag {
+  margin: 0.1em;
+  padding: 0.7em;
+  max-width: 5em;
+  min-width: 5em;
+  max-height: 5em;
+  min-height: 5em;
+  background-image: url('./Assets/CraftBackgroundBehind.png');
+  border: rgb(140, 90, 0) 0.3em solid;
+  transition: 0.2s ease;
+}
+.image-drag:hover {
+  border: #3d2d00 0.3em solid;
+  transition: 0.2s ease;
+}
+
+.confirm {
+  appearance: none;
+  margin-top: 0.5em;
+  display: block;
+  width: 100%;
+  padding: 0.75em;
+  color: white;
+  font-size: large;
+  border: #71ba1a 0.2em solid;
+  background-color: #6db218;
+  transition: 0.2s ease;
+}
+.confirm:hover {
+  border: white 0.2em solid;
+  background-color: #71ba1a;
+  transition: 0.2s ease;
+}
+.confirm:active {
+  border: white 0.2em solid;
+  background-color: #4b7a12;
+  transition: 0.2s ease;
+}
